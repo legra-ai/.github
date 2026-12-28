@@ -1,0 +1,120 @@
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# The families of Legra repositories.
+#
+# A repository states its own family in .grapharch/grapharch.ttl, not here:
+#
+#   <https://github.com/legra-ai/some-repository> a artgov:Repository ;
+#       artgov:inFamily <urn:uuid:...> .
+#
+# Each IRI is minted once and stays the same when a name changes:
+#
+#   python3 -c "import uuid; print(uuid.uuid4().urn)"
+#
+# This repository is public: do not name private repositories here.
+
+<urn:uuid:b266df60-793c-4b65-8ba7-4fc02f1b9455>
+    a artgov:Family ;
+    annotation:slug "legra" ;
+    rdfs:label "Legra"@en ;
+    rdfs:comment "The Legra graph database and its websites."@en ;
+    annotation:sortKey "01" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:65a6ec24-02ed-4676-a8fd-1054bf731296>
+    a artgov:Family ;
+    annotation:slug "tools" ;
+    rdfs:label "Tools"@en ;
+    rdfs:comment "Command-line tools, build tools and shared workflows for developers."@en ;
+    annotation:sortKey "02" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:4277bac9-a20a-47cc-8e96-c749440f122b>
+    a artgov:Family ;
+    annotation:slug "turbo" ;
+    rdfs:label "Turbo"@en ;
+    rdfs:comment "Fast native engines for Python projects that use RDFLib, pySHACL and OWL-RL."@en ;
+    annotation:sortKey "03" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:fb136593-dca2-49ad-8545-c759fc0e4fa4>
+    a artgov:Family ;
+    annotation:slug "rdf-owl-shacl" ;
+    rdfs:label "RDF, OWL and SHACL"@en ;
+    rdfs:comment "Models, reasoning and validation for RDF, OWL, SHACL and Datalog."@en ;
+    annotation:sortKey "04" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:839e92eb-ba74-4aaa-b291-defb34f9586d>
+    a artgov:Family ;
+    annotation:slug "codec" ;
+    rdfs:label "Codecs"@en ;
+    rdfs:comment "Streaming readers and writers for RDF and OWL formats."@en ;
+    annotation:sortKey "05" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:4fec8350-f342-48c9-bc49-fa6e3a4c2523>
+    a artgov:Family ;
+    annotation:slug "iri" ;
+    rdfs:label "IRIs"@en ;
+    rdfs:comment "Parsing, resolving and shortening IRIs."@en ;
+    annotation:sortKey "06" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:9e359541-8762-4fb8-b814-a6957f38c53f>
+    a artgov:Family ;
+    annotation:slug "sparql" ;
+    rdfs:label "SPARQL"@en ;
+    rdfs:comment "Syntax trees, algebra and result formats for SPARQL."@en ;
+    annotation:sortKey "07" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:025a090a-12c5-4cf4-a20a-a40c1b2b35a9>
+    a artgov:Family ;
+    annotation:slug "property-graph" ;
+    rdfs:label "Property graphs"@en ;
+    rdfs:comment "Models and streaming readers for property graphs, Cypher and GQL."@en ;
+    annotation:sortKey "08" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752>
+    a artgov:Family ;
+    annotation:slug "rust" ;
+    rdfs:label "Rust libraries"@en ;
+    rdfs:comment "General building blocks for Rust services."@en ;
+    annotation:sortKey "09" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:349acf1a-b079-4f0a-a823-fc4e40071f32>
+    a artgov:Module ;
+    annotation:slug "rust-async" ;
+    rdfs:label "Async and streaming"@en ;
+    rdfs:comment "Files, streams, scheduling and rate limits for asynchronous code."@en ;
+    annotation:sortKey "01" ;
+    artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
+
+<urn:uuid:3964fa17-64a6-4f8a-a22c-c66c87744779>
+    a artgov:Module ;
+    annotation:slug "rust-http" ;
+    rdfs:label "HTTP and networking"@en ;
+    rdfs:comment "Typed, streaming HTTP services and network transports."@en ;
+    annotation:sortKey "02" ;
+    artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
+
+<urn:uuid:310d96b0-e466-48ef-a49a-342c750c01ff>
+    a artgov:Module ;
+    annotation:slug "rust-process" ;
+    rdfs:label "Processes and memory"@en ;
+    rdfs:comment "Memory budgets, caches, threads, daemons and logging."@en ;
+    annotation:sortKey "03" ;
+    artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
+
+<urn:uuid:55540f61-72bc-40bd-aefc-8741970da7ff>
+    a artgov:Module ;
+    annotation:slug "rust-values" ;
+    rdfs:label "Text and state"@en ;
+    rdfs:comment "State machines, task identities and text processing."@en ;
+    annotation:sortKey "04" ;
+    artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
