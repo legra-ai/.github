@@ -15,6 +15,10 @@
 #
 # This repository is public: do not name private repositories here.
 
+<urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3>
+    a artgov:Authority ;
+    rdfs:label "Legra"@en .
+
 <urn:uuid:b266df60-793c-4b65-8ba7-4fc02f1b9455>
     a artgov:Family ;
     annotation:slug "legra" ;
