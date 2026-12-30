@@ -1,8 +1,10 @@
 @prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-# The families of Legra repositories.
+# The families of Legra repositories, and the top row of their public websites.
 #
 # A repository states its own family in .grapharch/grapharch.ttl, not here:
 #
@@ -122,3 +124,35 @@
     rdfs:comment "State machines, task identities and text processing."@en ;
     annotation:sortKey "04" ;
     artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
+
+# The top row of every public website: the open source of Legra.
+<https://github.com/legra-ai> ga:umbrella <urn:legra:umbrella:open-source> .
+
+<urn:legra:umbrella:open-source> a ga:Umbrella ;
+    dct:title "Legra Open Source" ;
+    ga:brandLogo <urn:legra:umbrella:open-source:brand> ;
+    ga:headerLink
+        <urn:legra:umbrella:link:why> ,
+        <urn:legra:umbrella:link:features> ,
+        <urn:legra:umbrella:link:registry> ,
+        <urn:legra:umbrella:link:articles> ,
+        <urn:legra:umbrella:link:docs> .
+
+# The image is the icon of legra.ai in its light colours: these websites have
+# no dark colours.
+<urn:legra:umbrella:open-source:brand> a ga:BrandMark ;
+    dct:title "Legra Open Source" ;
+    ga:wordmark "Legra Open Source" ;
+    ga:url "https://github.com/legra-ai" ;
+    ga:image "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZDFkMWYiLz48cGF0aCBkPSJNMjAgMTVhMSAxIDAgMCAxIDEtMWg2YTEgMSAwIDAgMSAxIDF2MjdoMTVhMSAxIDAgMCAxIDEgMXY2YTEgMSAwIDAgMS0xIDFIMjFhMSAxIDAgMCAxLTEtMXoiIGZpbGw9IiNmYmZiZmMiLz48L3N2Zz4K" .
+
+<urn:legra:umbrella:link:why> dct:title "Why Legra" ;
+    ga:url "https://about.legra.ai/why" ; ga:order 1 .
+<urn:legra:umbrella:link:features> dct:title "Features" ;
+    ga:url "https://about.legra.ai/features" ; ga:order 2 .
+<urn:legra:umbrella:link:registry> dct:title "Registry" ;
+    ga:url "https://about.legra.ai/registry" ; ga:order 3 .
+<urn:legra:umbrella:link:articles> dct:title "Articles" ;
+    ga:url "https://about.legra.ai/articles" ; ga:order 4 .
+<urn:legra:umbrella:link:docs> dct:title "Docs" ;
+    ga:url "https://docs.legra.ai/" ; ga:order 5 .
