@@ -157,30 +157,6 @@
     annotation:sortKey "10" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
-<urn:uuid:75268f58-2077-4e3e-bb80-66ec279284db>
-    a artgov:Family ;
-    annotation:slug "javascript" ;
-    rdfs:label "JavaScript"@en ;
-    rdfs:comment "Packages for Node.js, React and webpack projects."@en ;
-    annotation:sortKey "11" ;
-    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
-
-<urn:uuid:65a6ec24-02ed-4676-a8fd-1054bf731296>
-    a artgov:Family ;
-    annotation:slug "tools" ;
-    rdfs:label "Tools"@en ;
-    rdfs:comment "Command-line tools, build tools and shared workflows for developers."@en ;
-    annotation:sortKey "12" ;
-    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
-
-<urn:uuid:4fec8350-f342-48c9-bc49-fa6e3a4c2523>
-    a artgov:Family ;
-    annotation:slug "iri" ;
-    rdfs:label "IRIs"@en ;
-    rdfs:comment "Parsing, resolving and shortening IRIs."@en ;
-    annotation:sortKey "13" ;
-    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
-
 # The top row of every public website: the open source of Legra.
 <https://github.com/legra-ai> ga:umbrella <urn:legra:umbrella:open-source> .
 
