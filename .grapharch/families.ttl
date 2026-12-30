@@ -29,60 +29,76 @@
     annotation:sortKey "01" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
-<urn:uuid:65a6ec24-02ed-4676-a8fd-1054bf731296>
+<urn:uuid:e4a99f86-69db-49db-b52b-be1a6d32c685>
     a artgov:Family ;
-    annotation:slug "tools" ;
-    rdfs:label "Tools"@en ;
-    rdfs:comment "Command-line tools, build tools and shared workflows for developers."@en ;
+    annotation:slug "reasoning" ;
+    rdfs:label "Reasoning and validation"@en ;
+    rdfs:comment "Inference, OWL profile checks and SHACL validation."@en ;
     annotation:sortKey "02" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
 <urn:uuid:4277bac9-a20a-47cc-8e96-c749440f122b>
     a artgov:Family ;
     annotation:slug "turbo" ;
-    rdfs:label "Turbo"@en ;
+    rdfs:label "Turbo for Python"@en ;
     rdfs:comment "Fast native engines for Python projects that use RDFLib, pySHACL and OWL-RL."@en ;
     annotation:sortKey "03" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
+<urn:uuid:9e359541-8762-4fb8-b814-a6957f38c53f>
+    a artgov:Family ;
+    annotation:slug "queries-stores" ;
+    rdfs:label "Queries and stores"@en ;
+    rdfs:comment "SPARQL syntax, algebra and results, and one way to reach any query store."@en ;
+    annotation:sortKey "04" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
 <urn:uuid:fb136593-dca2-49ad-8545-c759fc0e4fa4>
     a artgov:Family ;
-    annotation:slug "rdf-owl-shacl" ;
-    rdfs:label "RDF, OWL and SHACL"@en ;
-    rdfs:comment "Models, reasoning and validation for RDF, OWL, SHACL and Datalog."@en ;
-    annotation:sortKey "04" ;
+    annotation:slug "rdf-owl-models" ;
+    rdfs:label "RDF and OWL models"@en ;
+    rdfs:comment "Typed values, IRIs, datatypes and canonical order for RDF and OWL."@en ;
+    annotation:sortKey "05" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
 <urn:uuid:839e92eb-ba74-4aaa-b291-defb34f9586d>
     a artgov:Family ;
-    annotation:slug "codec" ;
-    rdfs:label "Codecs"@en ;
+    annotation:slug "rdf-owl-formats" ;
+    rdfs:label "RDF and OWL formats"@en ;
     rdfs:comment "Streaming readers and writers for RDF and OWL formats."@en ;
-    annotation:sortKey "05" ;
-    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
-
-<urn:uuid:4fec8350-f342-48c9-bc49-fa6e3a4c2523>
-    a artgov:Family ;
-    annotation:slug "iri" ;
-    rdfs:label "IRIs"@en ;
-    rdfs:comment "Parsing, resolving and shortening IRIs."@en ;
     annotation:sortKey "06" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
-<urn:uuid:9e359541-8762-4fb8-b814-a6957f38c53f>
-    a artgov:Family ;
-    annotation:slug "sparql" ;
-    rdfs:label "SPARQL"@en ;
-    rdfs:comment "Syntax trees, algebra and result formats for SPARQL."@en ;
-    annotation:sortKey "07" ;
-    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+<urn:uuid:25cf736d-7205-468e-8ac7-428c88313676>
+    a artgov:Module ;
+    annotation:slug "rdf-formats" ;
+    rdfs:label "RDF formats"@en ;
+    rdfs:comment "Turtle, N-Triples, JSON-LD, RDF/XML, RDFa and Notation3."@en ;
+    annotation:sortKey "01" ;
+    artgov:inFamily <urn:uuid:839e92eb-ba74-4aaa-b291-defb34f9586d> .
+
+<urn:uuid:311cd8c6-b697-48df-b019-f1dd63d29421>
+    a artgov:Module ;
+    annotation:slug "owl-formats" ;
+    rdfs:label "OWL formats"@en ;
+    rdfs:comment "Functional-Style Syntax, Manchester Syntax, OWL/XML, OWL/JSON, OBO and OWL in RDF."@en ;
+    annotation:sortKey "02" ;
+    artgov:inFamily <urn:uuid:839e92eb-ba74-4aaa-b291-defb34f9586d> .
+
+<urn:uuid:6037acaf-0935-4e56-917d-eb8f924b4a8b>
+    a artgov:Module ;
+    annotation:slug "format-building-blocks" ;
+    rdfs:label "Shared building blocks"@en ;
+    rdfs:comment "Parts that several readers use."@en ;
+    annotation:sortKey "03" ;
+    artgov:inFamily <urn:uuid:839e92eb-ba74-4aaa-b291-defb34f9586d> .
 
 <urn:uuid:025a090a-12c5-4cf4-a20a-a40c1b2b35a9>
     a artgov:Family ;
     annotation:slug "property-graph" ;
     rdfs:label "Property graphs"@en ;
     rdfs:comment "Models and streaming readers for property graphs, Cypher and GQL."@en ;
-    annotation:sortKey "08" ;
+    annotation:sortKey "07" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
 <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752>
@@ -90,7 +106,7 @@
     annotation:slug "rust" ;
     rdfs:label "Rust libraries"@en ;
     rdfs:comment "General building blocks for Rust services."@en ;
-    annotation:sortKey "09" ;
+    annotation:sortKey "08" ;
     artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
 <urn:uuid:349acf1a-b079-4f0a-a823-fc4e40071f32>
@@ -124,6 +140,46 @@
     rdfs:comment "State machines, task identities and text processing."@en ;
     annotation:sortKey "04" ;
     artgov:inFamily <urn:uuid:6443ae11-ad34-4cee-9a0c-75e03cabe752> .
+
+<urn:uuid:a356ef60-8dae-42f5-94a8-dc9331401383>
+    a artgov:Family ;
+    annotation:slug "cargo-releases" ;
+    rdfs:label "Cargo and releases"@en ;
+    rdfs:comment "Cargo subcommands, versions, Git hooks and release workflows."@en ;
+    annotation:sortKey "09" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:38dd2c70-6266-4057-ac5c-f2589804ee65>
+    a artgov:Family ;
+    annotation:slug "setup-secrets" ;
+    rdfs:label "Setup and secrets"@en ;
+    rdfs:comment "Install tools and keep secrets safe on a developer machine."@en ;
+    annotation:sortKey "10" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:75268f58-2077-4e3e-bb80-66ec279284db>
+    a artgov:Family ;
+    annotation:slug "javascript" ;
+    rdfs:label "JavaScript"@en ;
+    rdfs:comment "Packages for Node.js, React and webpack projects."@en ;
+    annotation:sortKey "11" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:65a6ec24-02ed-4676-a8fd-1054bf731296>
+    a artgov:Family ;
+    annotation:slug "tools" ;
+    rdfs:label "Tools"@en ;
+    rdfs:comment "Command-line tools, build tools and shared workflows for developers."@en ;
+    annotation:sortKey "12" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
+
+<urn:uuid:4fec8350-f342-48c9-bc49-fa6e3a4c2523>
+    a artgov:Family ;
+    annotation:slug "iri" ;
+    rdfs:label "IRIs"@en ;
+    rdfs:comment "Parsing, resolving and shortening IRIs."@en ;
+    annotation:sortKey "13" ;
+    artgov:governedBy <urn:uuid:aa8c4902-8816-4d97-b0cd-bc4981b70ed3> .
 
 # The top row of every public website: the open source of Legra.
 <https://github.com/legra-ai> ga:umbrella <urn:legra:umbrella:open-source> .
